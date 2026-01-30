@@ -1,0 +1,13 @@
+{
+  "domain": "qwen3_asr",
+  "name": "Qwen3-ASR STT (MLX-Audio)",
+  "codeowners": ["@nichwang88"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/nichwang88/ha-qwen3-asr",
+  "homeassistant": "2026.1.0",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/nichwang88/ha-qwen3-asr/issues",
+  "requirements": ["aiohttp>=3.8.0"],
+  "version": "1.0.0"
+}

@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Qwen3-ASR STT Configuration",
+        "description": "Set up your Qwen3-ASR STT service. Default server runs on {default_host}:{default_port}",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "model": "Model Size",
+          "language": "Default Language",
+          "timeout": "Timeout (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Qwen3-ASR server. Please check host and port.",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "This server is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Qwen3-ASR STT Options",
+        "description": "Update Qwen3-ASR STT configuration",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "model": "Model Size",
+          "language": "Default Language",
+          "timeout": "Timeout (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Qwen3-ASR server",
+      "unknown": "Unexpected error occurred"
+    }
+  }
+}

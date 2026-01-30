@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Qwen3-ASR 语音识别配置",
+        "description": "设置 Qwen3-ASR 语音识别服务。默认服务器运行在 {default_host}:{default_port}",
+        "data": {
+          "host": "主机地址",
+          "port": "端口",
+          "model": "模型大小",
+          "language": "默认语言",
+          "timeout": "超时时间（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到 Qwen3-ASR 服务器，请检查主机和端口。",
+      "unknown": "发生未知错误"
+    },
+    "abort": {
+      "already_configured": "此服务器已配置"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Qwen3-ASR 语音识别选项",
+        "description": "更新 Qwen3-ASR 语音识别配置",
+        "data": {
+          "host": "主机地址",
+          "port": "端口",
+          "model": "模型大小",
+          "language": "默认语言",
+          "timeout": "超时时间（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到 Qwen3-ASR 服务器",
+      "unknown": "发生未知错误"
+    }
+  }
+}
