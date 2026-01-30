@@ -7,7 +7,7 @@ A custom Home Assistant integration that provides Speech-to-Text (STT) functiona
 - **Local Processing**: All speech recognition happens locally on your Mac with Apple Silicon
 - **High Performance**: Optimized for Apple Silicon using MLX framework
 - **Multiple Languages**: Supports Chinese, English, Japanese, and Korean
-- **Configurable Models**: Choose between 0.6B (fast) or 1.5B (accurate) models
+- **Configurable Models**: Choose between 0.6B (fast) or 1.7B (accurate) models
 - **Auto Language Detection**: Automatically detect language or manually specify
 - **Easy Configuration**: Simple config flow UI in Home Assistant
 
@@ -62,7 +62,7 @@ pip install mlx-audio flask
 4. Enter your configuration:
    - **Host**: IP address or hostname of the API server (default: localhost)
    - **Port**: Port number (default: 7862)
-   - **Model Size**: Choose 0.6B (fast) or 1.5B (accurate)
+   - **Model Size**: Choose 0.6B (fast) or 1.7B (accurate)
    - **Default Language**: Choose auto, zh-CN, en-US, ja-JP, or ko-KR
    - **Timeout**: Request timeout in seconds (default: 30)
 
@@ -72,7 +72,7 @@ pip install mlx-audio flask
 |--------|-------------|---------|
 | Host | API server hostname or IP | localhost |
 | Port | API server port | 7862 |
-| Model Size | 0.6B (fast) or 1.5B (accurate) | 0.6B |
+| Model Size | 0.6B (fast) or 1.7B (accurate) | 0.6B |
 | Default Language | auto, zh-CN, en-US, ja-JP, ko-KR | auto |
 | Timeout | Request timeout in seconds | 30 |
 
@@ -107,8 +107,8 @@ Once configured, the integration will appear as an STT provider in Home Assistan
 - Speed: Faster inference
 - Best for: Real-time applications
 
-### Qwen3-ASR 1.5B (Accurate)
-- Model: `mlx-community/Qwen3-ASR-1.5B-8bit`
+### Qwen3-ASR 1.7B (Accurate)
+- Model: `mlx-community/Qwen3-ASR-1.7B-8bit`
 - Size: ~1.5GB
 - Speed: Slower but more accurate
 - Best for: Accuracy-critical applications

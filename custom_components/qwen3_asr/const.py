@@ -40,13 +40,13 @@ LANGUAGE_MAP = {
 # Model options (model size parameter sent to API)
 AVAILABLE_MODELS = [
     "0.6B",  # mlx-community/Qwen3-ASR-0.6B-8bit
-    "1.5B",  # mlx-community/Qwen3-ASR-1.5B-8bit
+    "1.7B",  # mlx-community/Qwen3-ASR-1.7B-8bit
 ]
 
 # Model display names
 MODEL_NAMES = {
     "0.6B": "Qwen3-ASR 0.6B (Fast)",
-    "1.5B": "Qwen3-ASR 1.5B (Accurate)",
+    "1.7B": "Qwen3-ASR 1.7B (Accurate)",
 }
 
 # Timeout range
