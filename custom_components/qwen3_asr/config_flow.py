@@ -76,9 +76,8 @@ async def validate_input(hass: HomeAssistant, data: dict[str, Any]) -> dict[str,
         raise CannotConnect(f"Error connecting to server: {err}") from err
 
     # Return info that you want to store in the config entry.
-    model_name = MODEL_NAMES.get(data.get(CONF_MODEL, DEFAULT_MODEL), data.get(CONF_MODEL, DEFAULT_MODEL))
     return {
-        "title": f"Qwen3-ASR ({model_name})",
+        "title": "Qwen3-ASR STT",
     }
 
 
